@@ -2,9 +2,7 @@
 
 Windows and OBS-friendly Spotify widget backed by the Spotify Web API.
 
-This folder is standalone and can be pushed to GitHub as its own repository.
-
-This project is a web-based fork of the original Linux Eww music player widget from the parent project.
+This project is a web-based fork of the original Linux Eww-musicplayer widget from [the parent project.](https://github.com/UwierzWSkilla/eww-musicplayer)
 
 ## What you need
 
