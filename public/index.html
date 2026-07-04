@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify OBS Widget</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="scene">
+      <section class="music-widget music-widget-hover hidden" id="widget">
+        <div class="music-cover-shell">
+          <img id="cover" class="music-cover" alt="Album cover" />
+        </div>
+
+        <div class="music-info">
+          <div class="music-header">
+            <div></div>
+            <div class="spotify-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <circle cx="12" cy="12" r="12"></circle>
+                <path d="M17.42 16.34a.75.75 0 0 1-1.03.24c-2.81-1.72-6.35-2.11-10.52-1.17a.75.75 0 1 1-.33-1.46c4.56-1.03 8.48-.58 11.64 1.35.35.21.46.67.24 1.04Z"></path>
+                <path d="M18.89 13.05a.94.94 0 0 1-1.29.31c-3.21-1.97-8.1-2.54-11.9-1.39a.94.94 0 1 1-.54-1.8c4.34-1.31 9.75-.68 13.42 1.57.45.27.58.85.31 1.31Z"></path>
+                <path d="M19.02 9.61c-3.84-2.28-10.19-2.49-13.85-1.34a1.13 1.13 0 0 1-.68-2.15c4.21-1.33 11.21-1.08 15.68 1.58a1.13 1.13 0 0 1-1.15 1.91Z"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="music-text-block">
+            <h1 id="title">Nothing playing</h1>
+            <p id="artist">Connect Spotify to start.</p>
+          </div>
+
+          <div class="music-progress-wrapper">
+            <div class="music-progress-line">
+              <div class="music-progress-track">
+                <div id="progressBar" class="music-progress-bar"></div>
+              </div>
+              <span class="time-meta" id="timeMeta">0:00 / -0:00</span>
+            </div>
+          </div>
+
+          <div class="controls">
+            <button type="button" data-action="previous" aria-label="Previous track">&#9198;</button>
+            <button type="button" data-action="toggle" id="toggleButton" aria-label="Play or pause">&#9654;</button>
+            <button type="button" data-action="next" aria-label="Next track">&#9197;</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="auth-card" id="authCard">
+        <p class="eyebrow">Windows + OBS</p>
+        <h2>Spotify widget</h2>
+        <p id="authMessage">Checking Spotify connection...</p>
+        <a class="auth-link" id="authLink" href="/auth/login">Connect Spotify</a>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

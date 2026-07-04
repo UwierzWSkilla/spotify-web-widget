@@ -1,0 +1,4 @@
+node_modules/
+.spotify-auth.json
+.spotify-auth-state.json
+npm-debug.log*
